@@ -27,15 +27,40 @@
 
 ## 메뉴 Scene
 ## ⚔ 전투 TAB
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/e3548eaa-1cd9-4313-aaa8-6cefe750b445" alt="전투 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/ec996730-207b-4ffa-95f6-351ac3a444ea" alt="전투 탭2" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/a51f38a6-1eda-4eb0-a6fd-1f798037f2a1" alt="전투 탭3" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/36301799-9418-412f-bb17-83351608fd1d" alt="전투 탭4" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/c9edef64-0522-4796-a268-3501a719702d" alt="전투 탭5" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/11906ce7-7c5d-41a9-8e46-37c9ef3c84a6" alt="전투 탭6" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/a49a3d4c-5b23-47b7-afdf-047a52018dd4" alt="전투 탭7" width="10%"/>
 
+-**전투 탭**에선 **게임 시작**, **환경 설정**, **스테이지 선택**이 가능합니다.
+
+-**게임 시작**: 일정 시간마다 충전되는 제니를 소모해 게임을 시작합니다.
+
+-**환경 설정**: frame rate, BGM On/Off, SFX On/Off를 설정합니다.
+
+-**스테이지 선택**: 스테이지를 선택합니다.
 
 ## 💰 상점 TAB
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/dee07909-e2c6-48f3-a9f0-8394ddf16b77" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/6632f8d2-5e1b-4fec-bd57-bff17a245661" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/1b3d9932-8399-4735-968f-06dfc2eba2cd" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/e529e427-e0b0-4ba5-8e11-621742ab9984" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/19d930ef-fcb7-4b42-8702-5b3d0f2fd150" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/5406a2cc-0b8a-4fbe-ae99-80b27bb30171" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/ae19d10c-d8f9-4fe9-83f1-bca7952b6da2" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/a1145aa7-3542-4c4f-830f-780686de980d" alt="상점 탭1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/1bdea7f6-3360-4473-9b16-0e3eef70e6ad" alt="상점 탭1" width="10%"/>
+
+-**보상형 광고**: 일정 시간마다 광고를 시청하고, 보상을 얻을 수 있습니다.
+
+-**가중치 랜덤 가챠 시스템**: 유료 재화를 소모해 가챠를 돌려 장비를 획득할 수 있습니다.(1회/10회)
+
+-**재화 구매**: 유료 / 무료 재화를 구매할 수 있습니다. 유료 재화는 **IAP(In-App-Purchasing)**을 통해 구매 가능합니다.
+
+-**Price Localization**: 각 국가에 따른 금액으로 유료 재화의 가격이 표기됩니다.
 
 ## 🛠 장비 TAB
 
