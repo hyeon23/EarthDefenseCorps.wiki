@@ -79,8 +79,49 @@
 
 ## 🎮 인 게임 Scene
 
-## 💾 DB 
-<img src="https://user-images.githubusercontent.com/57510872/177346549-bc42fc9f-64d0-45e2-a59e-8de8afe66c0a.png" alt="AWS 서버" width="80%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/c21561ee-634a-4139-8d25-fb154a41bcf7" alt="인게임 씬1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/240b6a3b-25b5-42ff-8d0c-f33efbb9b2a5" alt="인게임 씬2" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/70e8233c-c18d-4bb1-929f-d35c496712ec" alt="인게임 씬3" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/0722f7cf-0fd0-45de-aedf-544b742c79b4" alt="인게임 씬4" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/9febad3c-015a-467e-b3f2-af1aa695cf51" alt="인게임 씬5" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/c0e97088-16a8-4bfc-a73d-ea0653f78e27" alt="인게임 씬6" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/5d6a1c25-1dfb-4a50-bba3-30ab976e1ff4" alt="인게임 씬7" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/0010d544-6fbb-483c-b87c-dcbcf9c4de94" alt="인게임 씬8" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/548bb21b-061e-4ef9-8468-b7a78c1b00d1" alt="인게임 씬9" width="10%"/>
+
+-**전투 시스템**: 타격, 피격, 필살기, 패링 시스템을 구현했습니다.
+
+-**페이즈 시스템**: 페이즈마다 진행 정보를 출력하는 시스템을 구현했스니다.
+
+-**스폰 시스템**: 적 스폰 시스템을 구현했습니다.
+
+-**Back Ground Scrolling**: 배경 스크롤 기술을 사용했습니다.
+
+-**Back Ground Parallax**: 배경 패럴렉스 기술을 사용했습니다.
+
+-**UI Particle**: UI Particle 기술을 사용했습니다.
+
+-**Particle 시스템**: 적 타격, 격파, 피격 등에 Particle 시스템을 사용했습니다.
+
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/d5e05096-3f4c-47c7-b9c5-252f6f4b7502" alt="인게임 포즈" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/91f704d9-45cc-49e6-8bda-b6223eeba5c6" alt="인게임 오버" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/944af76e-6bd3-475b-ac94-e178dc8668ee" alt="인게임 클리어" width="10%"/>
+
+-**Game Pause**: 게임 멈춤 기능을 구현했습니다.(다시, 메뉴, 리트라이 기능 구현)
+
+-**Game Over**: 게임 오버 기능 구현(골드 획득)
+
+-**Game Clear**: 게임 클리어 기능 구현(다음 스테이지 해금 및 골드 획득)
+
+## 💾 DB
+
+-**중요 데이터**: 치명적인 오류를 발생시킬 수 있는 데이터는 AWS 서버에 저장하고, API 통신을 통해 주고 받는 방식으로 처리했습니다.
+
+-**API 통신**: 서버와 통신하기 위한 GET, POST, DELETE, PUT을 개발했습니다.
+
+-**비 중요 데이터**: 개발자에게 유리하거나, 오류 발생 가능성이 없는 데이터는 PlayerPrefs를 통해 처리했습니다.
+
+- [DB Team's Repository](https://github.com/EarthDefenseCorps/earth-defense-corps-backend)
 
 
 
