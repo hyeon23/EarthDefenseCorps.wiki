@@ -15,17 +15,22 @@
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/ab1dc67a-4d21-4b6c-a527-4ddb3831079e" alt="GPGS 로그인3" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/4a3985c2-5a8f-4211-9633-ae94a2de90c8" alt="GPGS 로그인4" width="10%"/>
 
--**GPGS(Google Play Gaming Service)** **자동 로그인 기능** 구현
+-**GPGS(Google Play Gaming Service)** **자동 로그인 기능** 구현했습니다.
 
--GPGS에서 생성된 **토큰**을 API를 통해 # **AWS(Amazon Web Service)**에 보내어 **자동 회원가입 기능** 구현
+-GPGS에서 생성된 **토큰**을 API를 통해 # **AWS(Amazon Web Service)**에 보내어 **자동 회원가입 기능** 구현했습니다.
 
 ## 〰 로딩 Scene
 
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
 
--씬 전환 시, 데이터 로드 및 서버 동기화를 위해 로딩 씬 기능 구현
+-씬 전환 시, 데이터 로드 및 서버 동기화를 위해 로딩 씬 기능 구현했습니다.
 
 ## 메뉴 Scene
+
+- **Time.x Shader**: 메인 메뉴의 배경 화면에 Time.x Shader를 적용해 흘러가도록 적용했습니다.
+
+- **전면 광고** : Unity Ads를 활용해 일정 시간마다 메뉴 Scene에서 탭 간 이동이 발생할 경우 광고가 재생됩니다.
+
 ## ⚔ 전투 TAB
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/e3548eaa-1cd9-4313-aaa8-6cefe750b445" alt="전투 탭1" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/ec996730-207b-4ffa-95f6-351ac3a444ea" alt="전투 탭2" width="10%"/>
@@ -54,13 +59,15 @@
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/a1145aa7-3542-4c4f-830f-780686de980d" alt="상점 탭8" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/1bdea7f6-3360-4473-9b16-0e3eef70e6ad" alt="상점 탭9" width="10%"/>
 
--**보상형 광고**: 일정 시간마다 광고를 시청하고, 보상을 얻을 수 있습니다.
+-**보상형 광고**: Unity Ads를 활용해 일정 시간마다 광고를 시청하고, 보상을 얻을 수 있습니다.
 
 -**가중치 랜덤 가챠 시스템**: 유료 재화를 소모해 가챠를 돌려 장비를 획득할 수 있습니다.(1회/10회)
 
--**재화 구매**: 유료 / 무료 재화를 구매할 수 있습니다. 유료 재화는 **IAP(In-App-Purchasing)**을 통해 구매 가능합니다.
+-**Particle Attracter**: 재화 구매 시, 재화가 빨려 들어가는 움직임을 구현했습니다.
 
--**Price Localization**: 각 국가에 따른 금액으로 유료 재화의 가격이 표기됩니다.
+-**IAP(In-App-Perchasing)**: 유료 / 무료 재화를 구매할 수 있습니다. 유료 재화는 **IAP(In-App-Purchasing)**을 통해 구매 가능합니다.
+
+-**IAP Price Localization**: 각 국가에 따른 금액으로 유료 재화의 가격이 표기됩니다.
 
 ## 🛠 장비 TAB
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/12bb4c39-6939-43bc-ac5a-0fe8a271614c" alt="장비 탭1" width="10%"/>
@@ -76,7 +83,6 @@
 
 -**장비 판매**: 장비를 판매하고, 골드를 획득합니다.
 
-
 ## 🎮 인 게임 Scene
 
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/c21561ee-634a-4139-8d25-fb154a41bcf7" alt="인게임 씬1" width="10%"/>
@@ -89,11 +95,19 @@
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/0010d544-6fbb-483c-b87c-dcbcf9c4de94" alt="인게임 씬8" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/548bb21b-061e-4ef9-8468-b7a78c1b00d1" alt="인게임 씬9" width="10%"/>
 
--**전투 시스템**: 타격, 피격, 필살기, 패링 시스템을 구현했습니다.
+-**전투 시스템**: **타격, 피격, 필살기, 패링** 시스템을 구현했습니다.
 
--**페이즈 시스템**: 페이즈마다 진행 정보를 출력하는 시스템을 구현했스니다.
+-**게이지 시스템**: 쉴드 게이지, 필살기 게이지를 통해 액션을 수행하는 시스템을 구현했습니다.
+
+- **콤보 시스템**: 필살기 게이지 충전에 관여하는 콤보 시스템을 구현했습니다.
+
+- **HUD Damage[Head Up Display Damage]**: 적 타격 시, 타격 데미지를 출력되는 시스템을 구현했습니다.
+
+-**스테이지 시스템**: 페이즈마다 진행 정보를 출력하며 스테이지가 진행되도록 시스템을 구현했습니다.
 
 -**스폰 시스템**: 적 스폰 시스템을 구현했습니다.
+
+
 
 -**Back Ground Scrolling**: 배경 스크롤 기술을 사용했습니다.
 
@@ -115,11 +129,11 @@
 
 ## 💾 DB
 
--**중요 데이터**: 치명적인 오류를 발생시킬 수 있는 데이터는 AWS 서버에 저장하고, API 통신을 통해 주고 받는 방식으로 처리했습니다.
+-**Server DB**: 치명적인 오류를 발생 시킬 수 있는 데이터는 AWS 서버에 저장하고, API 통신을 통해 주고 받는 방식으로 사용합니다.
 
--**API 통신**: 서버와 통신하기 위한 GET, POST, DELETE, PUT을 개발했습니다.
+-**API 통신**: 서버와 게임이 통신하기 위한 각종 GET, POST, DELETE, PUT API를 개발했습니다.
 
--**비 중요 데이터**: 개발자에게 유리하거나, 오류 발생 가능성이 없는 데이터는 PlayerPrefs를 통해 처리했습니다.
+-**Local DB**: 개발자에게 유리하거나, 오류 발생 가능성이 없는 데이터는 PlayerPrefs를 통해 로컬에 저장했습니다.
 
 - [DB Team's Repository](https://github.com/EarthDefenseCorps/earth-defense-corps-backend)
 
