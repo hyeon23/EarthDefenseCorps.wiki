@@ -1,9 +1,10 @@
 ## INDEX 
 > - [로그인 / 회원가입 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EB%A1%9C%EA%B7%B8%EC%9D%B8-scene)
 > - [로딩 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EB%A1%9C%EB%94%A9-scene)
-> - [전투 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%A0%84%ED%88%AC-scene) 
-> - [상점 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%83%81%EC%A0%90-scene) 
-> - [장비 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%9E%A5%EB%B9%84-scene)
+> - [메뉴 Scene]() 
+> - [-전투 TAB](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%A0%84%ED%88%AC-scene) 
+> - [-상점 TAB](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%83%81%EC%A0%90-scene) 
+> - [-장비 TAB](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%9E%A5%EB%B9%84-scene)
 > - [인 게임 Scene](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-%EC%9D%B8-%EA%B2%8C%EC%9E%84-scene)
 > - [DB](https://github.com/hyeon23/EarthDefenseCorps/wiki/EARTH-DEFENSE-CORPS-Game-%F0%9F%91%BE-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5%E2%9A%94#-db)
 
@@ -20,11 +21,19 @@
 
 ## 〰 로딩 Scene
 
-## ⚔ 전투 Scene
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
 
-## 💰 상점 Scene
+-씬 전환 시, 데이터 로드 및 서버 동기화를 위해 로딩 씬 기능 구현
 
-## 🛠 장비 Scene
+## 메뉴 Scene
+## ⚔ 전투 TAB
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/837c5d4d-86ea-41f5-a715-a6dc3195b953" alt="로딩 씬1" width="10%"/>
+
+
+## 💰 상점 TAB
+
+## 🛠 장비 TAB
 
 ## 🎮 인 게임 Scene
 
