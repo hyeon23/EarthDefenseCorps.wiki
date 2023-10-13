@@ -56,8 +56,8 @@
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/19d930ef-fcb7-4b42-8702-5b3d0f2fd150" alt="상점 탭5" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/5406a2cc-0b8a-4fbe-ae99-80b27bb30171" alt="상점 탭6" width="10%"/>
 <img src="https://github.com/hyeon23/hyeon23/assets/77566434/ae19d10c-d8f9-4fe9-83f1-bca7952b6da2" alt="상점 탭7" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/a1145aa7-3542-4c4f-830f-780686de980d" alt="상점 탭8" width="10%"/>
-<img src="https://github.com/hyeon23/hyeon23/assets/77566434/1bdea7f6-3360-4473-9b16-0e3eef70e6ad" alt="상점 탭9" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/8ca374db-2d34-4f08-9ac8-1d331f5de84a" alt="상점 탭8" width="10%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/f423ca4e-2c49-4da4-9cf4-9ae5c4fddc6b" alt="상점 탭9" width="10%"/>
 
 -**보상형 광고**: Unity Ads를 활용해 일정 시간마다 광고를 시청하고, 보상을 얻을 수 있습니다.
 
